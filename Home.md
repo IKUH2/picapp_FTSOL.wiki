@@ -1,1 +1,1 @@
-<a href="https://gyazo.com/ff6671c5e1e9ea7c7cfe0618a424e043"><img src="https://i.gyazo.com/ff6671c5e1e9ea7c7cfe0618a424e043.gif" alt="Image from Gyazo" width="1000"/></a>Welcome to the picapp_FTSOL wiki!
+![](https://i.gyazo.com/ff6671c5e1e9ea7c7cfe0618a424e043.gif)
